@@ -115,6 +115,7 @@ export default function Hero() {
               fill
               className="object-cover"
               priority
+              unoptimized={true}
             />
           </div>
         </motion.div>
