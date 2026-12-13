@@ -110,7 +110,7 @@ export default function Hero() {
           
           <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-white/10 glow">
             <Image
-              src="/Abinaya.webp""
+              src="/Abinaya.webp"
               alt="Abinaya S"
               fill
               className="object-cover"
